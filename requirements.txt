@@ -1,0 +1,13 @@
+findspark
+gensim
+matplotlib
+numpy
+pandas
+plotly
+pyspark
+python-pptx
+scikit-learn
+seaborn
+sentence-transformers
+squarify
+pyspark==3.5.1
